@@ -1,0 +1,27 @@
+# Fichiers de configuration propres à chaque machine/serveur
+config/database.local.php
+.env
+.env.*
+!.env.example
+
+# Données, sauvegardes et exports privés
+backups/
+*.bak
+*.backup
+*.dump
+*.sql.gz
+*.zip
+
+# Fichiers temporaires système/éditeur
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.log
+
+# Outils locaux non nécessaires au site en ligne
+tools/
+
+# Photos sources lourdes non utilisées directement par le site public
+image/
+assets/images/optimized/
